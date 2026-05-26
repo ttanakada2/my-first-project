@@ -6,7 +6,7 @@ A simple Python utility for common string operations.
 
 - Reverse a string
 - Check if a string is a palindrome
-- Count word frequncy in a text
+- Count word frequency in a text
 
 ## Usage
 
@@ -18,13 +18,13 @@ is_palindrome("racecar")  # True
 word_count("the cat sat on the mat")  # {"the": 2, "cat": 1, ...}
 ```
 
-## Instalation
+## Installation
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Runing Tests
+## Running Tests
 
 ```bash
 python -m pytest
